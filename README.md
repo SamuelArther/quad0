@@ -20,6 +20,10 @@ When work starts, Quad0 follows the same rules as the rest of the family:
 
 The whole mission, how fROM0 is made, and the status of every emulator: **[fROM0 README](https://github.com/SamuelArther/fROM0#readme)**.
 
+## License
+
+**GPL-3.0** (see [LICENSE](LICENSE)). You're free to use, study, share and change it. If you share a version built on it, it has to stay under the GPL with its full source code, and it has to keep the "© fROM0, Samuel Arther 2026" copyright. Nobody can turn it into a closed-source product or pass it off as their own.
+
 ---
 
 © fROM0, Samuel Arther 2026
